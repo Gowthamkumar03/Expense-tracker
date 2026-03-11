@@ -1,0 +1,69 @@
+:root {
+    --primary: #2ecc71;
+    --secondary: #e74c3c;
+    --dark: #333;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.container {
+    width: 350px;
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Important for width */
+}
+
+.btn {
+    width: 100%;
+    padding: 10px;
+    background-color: #c9c7c9;
+    color: white(61, 56, 85);
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.list li {
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+    color: #333;
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    margin: 10px 0;
+    border-right: 5px solid #bbb;
+}
+
+.list li.plus { border-color: var(--primary); }
+.list li.minus { border-color: var(--secondary); }
+
+.delete-btn {
+    cursor: pointer;
+    background-color: #e74c3c;
+    border: 0;
+    color: #fff;
+    font-size: 10px;
+    line-height: 20px;
+    padding: 2px 5px;
+}
